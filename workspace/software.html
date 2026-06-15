@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Software Development - The DBC Corporation</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="service-styles.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  <link rel="stylesheet" href="service-animations.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="shortcut icon" href="Media/icon.png" />
+</head>
+<body data-theme="light" class="service-page">
+  
+   <!-- PRELOADER -->
+      <div id="preloader">
+        <div class="preloader-content">
+          <img src="Media/asset.png" alt="The DBC Corporation" class="preloader-logo" id="preloader-logo">
+          <div class="preloader-spinner"></div>
+          <p class="preloader-text">Loading Excellence...</p>
+        </div>
+      </div>
+
+  <div class="cursor"></div>
+
+  <div id="scroll-up" class="scroll-up">
+  <div class="scroll-up-inner">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+</div>
+
+  <!-- Header -->
+ <header class="header">
+    <nav>
+        <div class="logo-container">
+          <a href="index.html">
+            <img src="Media/asset.png"  alt="Logo" class="logo-img" id="main-logo" data-logo-light="Media/asset.png" data-logo-dark="Media/assetwhite.png"/>
+          </a>
+        </div>
+
+        <ul class="nav-pills" id="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+
+            <!-- Services with dropdown -->
+            <li class="dropdown">
+            <a href="index.html#services" class="drop-trigger">Services <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+                <li><a href="web.html">Web Development</a></li>
+                <li><a href="software.html">Software Development</a></li>
+                <li><a href="business.html">Business Consulting</a></li>
+            </ul>
+            </li>
+
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+  </header>
+
+  <!-- Service Hero Section -->
+  <section class="service-hero">
+    <div class="service-hero-overlay"></div>
+    <div class="service-hero-content">
+      <h1>Custom Software Development</h1>
+      <p class="service-hero-description">
+        Build powerful, scalable software solutions tailored to your business needs. From concept to deployment, we deliver cutting-edge applications that drive innovation and accelerate your digital transformation journey.
+      </p>
+      <div class="service-hero-cta">
+        <a href="#service-details" class="btn-service-primary">Explore Our Solutions</a>
+        <a href="#contact-section" class="btn-service-secondary">Start Your Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Overview -->
+  <section id="service-details" class="service-overview">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">Software Excellence</span>
+        <h2>Enterprise-Grade Software Solutions</h2>
+        <p class="section-lead">
+          We specialize in developing robust, scalable software applications that solve complex business challenges. From mobile apps and web platforms to enterprise systems and AI-powered solutions, we combine cutting-edge technology with proven development practices to deliver software that scales with your business and adapts to changing market demands.
+        </p>
+      </div>
+
+      <!-- Software Development Solutions -->
+      <div class="consultation-value">
+        <div class="value-cards">
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-cube"></i>
+            </div>
+            <h3>Custom Development</h3>
+            <p>Tailored software solutions built from scratch to match your unique business requirements and workflows.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-expand"></i>
+            </div>
+            <h3>Scalable Architecture</h3>
+            <p>Build applications that grow with your business, handling increased users and data volumes effortlessly.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-lock"></i>
+            </div>
+            <h3>Security First</h3>
+            <p>Enterprise-grade security measures, encryption, and compliance standards built into every application.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-sync"></i>
+            </div>
+            <h3>Cloud Integration</h3>
+            <p>Seamlessly integrate with cloud platforms like AWS, Azure, and Google Cloud for enhanced flexibility.</p>
+          </div>
+        </div>
+
+        <!-- <div class="value-highlight">
+          <div class="value-highlight-content">
+            <h3>Why Choose Our Software Development</h3>
+            <p>
+              In today's digital-first world, quality software is the backbone of competitive advantage. Our experienced development team combines industry best practices with the latest technologies to create applications that are not just functional but exceptional. We follow agile methodologies, maintain transparent communication, and ensure your software is delivered on time, within budget, and exceeding quality standards. From initial concept through post-launch support, we're committed to your software's success.
+            </p>
+          </div>
+          <div class="value-highlight-image">
+            <img src="Media/software2.jpg" alt="Software Development" />
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Software Services -->
+  <section class="consultation-services">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">Our Capabilities</span>
+        <h2>Comprehensive Software Development Services</h2>
+        <p class="section-lead">
+          End-to-end software solutions for every platform and use case.
+        </p>
+      </div>
+
+      <div class="services-showcase">
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Mobile App Development</h3>
+          </div>
+          <p>Native and cross-platform mobile applications for iOS and Android that provide exceptional user experiences.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> iOS & Android development</li>
+            <li><i class="fas fa-check-circle"></i> Cross-platform solutions</li>
+            <li><i class="fas fa-check-circle"></i> Progressive web apps</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-globe"></i>
+            </div>
+            <h3>Web Application Development</h3>
+          </div>
+          <p>Full-stack web applications using modern frameworks and technologies for optimal performance and user engagement.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Frontend development</li>
+            <li><i class="fas fa-check-circle"></i> Backend development</li>
+            <li><i class="fas fa-check-circle"></i> API development</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-server"></i>
+            </div>
+            <h3>Enterprise Solutions</h3>
+          </div>
+          <p>Large-scale enterprise software systems designed for complex business processes and high-volume operations.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> ERP systems</li>
+            <li><i class="fas fa-check-circle"></i> CRM platforms</li>
+            <li><i class="fas fa-check-circle"></i> Business intelligence tools</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3>AI & Machine Learning</h3>
+          </div>
+          <p>Intelligent software solutions powered by AI and machine learning for predictive analytics and automation.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> ML model development</li>
+            <li><i class="fas fa-check-circle"></i> Predictive analytics</li>
+            <li><i class="fas fa-check-circle"></i> Natural language processing</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-database"></i>
+            </div>
+            <h3>Data & Analytics</h3>
+          </div>
+          <p>Data-driven solutions that transform raw data into actionable insights for informed decision-making.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Data pipeline development</li>
+            <li><i class="fas fa-check-circle"></i> Analytics dashboards</li>
+            <li><i class="fas fa-check-circle"></i> Data warehousing</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>DevOps & Infrastructure</h3>
+          </div>
+          <p>Modern DevOps practices and cloud infrastructure ensuring reliable, scalable, and secure deployments.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> CI/CD pipelines</li>
+            <li><i class="fas fa-check-circle"></i> Cloud deployment</li>
+            <li><i class="fas fa-check-circle"></i> Infrastructure automation</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-refresh"></i>
+            </div>
+            <h3>Modernization & Migration</h3>
+          </div>
+          <p>Modernize legacy systems and seamlessly migrate to cloud-based solutions without disrupting operations.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Legacy system modernization</li>
+            <li><i class="fas fa-check-circle"></i> Cloud migration</li>
+            <li><i class="fas fa-check-circle"></i> System integration</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Development Process -->
+  <section class="service-process">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">How We Build</span>
+        <h2>Our Development Framework</h2>
+        <p class="section-lead">
+          Agile, transparent, and results-driven development process.
+        </p>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Requirements & Planning</h3>
+            <p>Comprehensive analysis of your business requirements, technical specifications, and project scope. We create detailed documentation and establish clear project goals.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Design & Architecture</h3>
+            <p>Expert system design with scalable architecture. We create detailed technical designs, prototypes, and UI/UX mockups for your approval.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Development & Coding</h3>
+            <p>Agile development with regular sprints, code reviews, and continuous integration. We follow best practices and coding standards throughout.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Testing & QA</h3>
+            <p>Rigorous testing including unit tests, integration tests, and user acceptance testing to ensure zero-defect deployment.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>Deployment & Support</h3>
+            <p>Smooth deployment to production with comprehensive monitoring, maintenance, and ongoing support for optimal performance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technology Stack -->
+  <section class="service-technologies">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">Technology Stack</span>
+        <h2>Modern Development Technologies</h2>
+        <p class="section-lead">
+          We leverage industry-leading technologies and frameworks for robust software solutions.
+        </p>
+      </div>
+
+      <div class="tech-categories">
+        <div class="tech-category">
+          <h3>Frontend Frameworks</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Vue.js</span>
+            <span class="tech-tag">Angular</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">Flutter</span>
+          </div>
+        </div>
+
+        <div class="tech-category">
+          <h3>Backend & Databases</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">Go</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">MongoDB</span>
+          </div>
+        </div>
+
+        <div class="tech-category">
+          <h3>Cloud & DevOps</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">AWS</span>
+            <span class="tech-tag">Azure</span>
+            <span class="tech-tag">Google Cloud</span>
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">Kubernetes</span>
+            <span class="tech-tag">Jenkins</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries We Serve -->
+  <section class="service-industries">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">Industries We Serve</span>
+        <h2>Expertise Across Sectors</h2>
+        <p class="section-lead">
+          We have deep experience building software for diverse industries.
+        </p>
+      </div>
+
+      <div class="industries-grid">
+        <div class="industry-tag"><i class="fas fa-rocket"></i> Startups & Scale-ups</div>
+        <div class="industry-tag"><i class="fas fa-shopping-cart"></i> E-commerce</div>
+        <div class="industry-tag"><i class="fas fa-heartbeat"></i> Healthcare & FinTech</div>
+        <div class="industry-tag"><i class="fas fa-graduation-cap"></i> EdTech</div>
+        <div class="industry-tag"><i class="fas fa-industry"></i> Manufacturing</div>
+        <div class="industry-tag"><i class="fas fa-hotel"></i> Hospitality & Travel</div>
+        <div class="industry-tag"><i class="fas fa-car"></i> Automotive</div>
+        <div class="industry-tag"><i class="fas fa-chart-bar"></i> Financial Services</div>
+        <div class="industry-tag"><i class="fas fa-shield-alt"></i> Cybersecurity</div>
+        <div class="industry-tag"><i class="fas fa-cloud"></i> SaaS Platforms</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="contact-section" class="service-cta">
+    <div class="service-container">
+      <div class="cta-content">
+        <h2>Ready to Build Your Next Software Solution?</h2>
+        <p>Let's discuss your project and bring your vision to life with cutting-edge technology.</p>
+        <div class="cta-buttons">
+          <a href="index.html#contact" class="btn-service-primary-large">Start Development</a>
+          <a href="tel:+917356126645" class="btn-service-outline-large">
+            <i class="fas fa-phone"></i> Call Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer dark-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-branding">
+          <img src="Media/assetwhite.png" alt="The DBC Corporation" class="footer-logo-img" />
+          <p>The Trailblazer in Business Innovation</p>
+        </div>
+
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=61581627479634" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://youtube.com/@thedbccorporation" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com/DbcThe41058" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.linkedin.com/company/thedbccorporation" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/thedbccorporation" target="_blank"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 The DBC Corporation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script src="service-animations.js" defer></script>
+   <!-- ============================================= -->
+    <!-- CHATBOT WIDGET INTEGRATION (Fixed & Optimized) -->
+    <!-- ============================================= -->
+
+    <!-- Floating Chat Icon (Vertically centered on right) -->
+   <div id="chatbot-icon">💬</div>
+
+    <!-- Chatbot Popup -->
+    <div id="chatbot-popup">
+      <div id="chatbot-header">
+        DBC Assistant
+        <span id="chatbot-close">✖</span>
+      </div>
+      <iframe src="chatbot.html" id="chatbot-iframe" loading="lazy"></iframe>
+    </div>
+
+    <style>
+      /* Icon - bottom-left corner */
+      #chatbot-icon {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        width: 56px;
+        height: 56px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 26px;
+        background: rgb(31, 75, 237);
+        color: #fff;
+        border-radius: 50%;
+        box-shadow: 0 10px 25px rgba(31, 75, 237, 0.3);
+        cursor: pointer;
+        z-index: 10000;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      #chatbot-icon:hover {
+        transform: scale(1.15);
+        box-shadow: 0 20px 40px rgba(31, 75, 237, 0.5);
+        left: 15px; /* slight push left on hover */
+      }
+
+      /* Popup - appears above the icon, aligned to the left */
+      #chatbot-popup {
+        position: fixed;
+        bottom: 90px;
+        left: 20px;
+        width: 360px;
+        height: 520px;
+        background: white;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.18);
+        z-index: 10000;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(20px) scale(0.95);
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* Open state - smooth slide-up + fade + scale */
+      #chatbot-popup.open {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+
+      #chatbot-header {
+        background: linear-gradient(135deg, #1e2a44, #2b3f67);
+        color: white;
+        padding: 14px 16px;
+        font-weight: 600;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      #chatbot-close {
+        cursor: pointer;
+        font-size: 20px;
+        opacity: 0.9;
+        transition: opacity 0.2s;
+      }
+
+      #chatbot-close:hover { opacity: 1; }
+
+      #chatbot-iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        flex: 1;
+      }
+
+      /* Mobile adjustments */
+      @media (max-width: 768px) {
+        #chatbot-popup {
+          left: 10px;
+          right: 10px;
+          width: auto;
+          height: 70vh;
+          max-height: 600px;
+          bottom: 90px;
+        }
+        #chatbot-icon {
+          left: 20px;
+        }
+        #chatbot-icon:hover {
+          left: 20px;
+        }
+      }
+    </style>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const icon = document.getElementById('chatbot-icon');
+        const popup = document.getElementById('chatbot-popup');
+        const closeBtn = document.getElementById('chatbot-close');
+
+        // Open with animation
+        icon.onclick = (e) => {
+          e.stopPropagation();
+          popup.classList.add('open');
+          icon.style.opacity = '0.4';
+        };
+
+        // Close with animation
+        const closeChat = () => {
+          popup.classList.remove('open');
+          icon.style.opacity = '1';
+        };
+
+        closeBtn.onclick = (e) => {
+          e.stopPropagation();
+          closeChat();
+        };
+
+        // Listen for close message from iframe
+        window.addEventListener('message', (event) => {
+          if (event.data === 'closeChatbot') {
+            closeChat();
+          }
+        });
+
+        // Close on outside click
+        document.addEventListener('click', (e) => {
+          if (!popup.contains(e.target) && e.target !== icon && popup.classList.contains('open')) {
+            closeChat();
+          }
+        });
+
+        popup.onclick = (e) => e.stopPropagation();
+      });
+    </script>
+  <!-- ============================================= -->
+  <!-- END CHATBOT WIDGET INTEGRATION -->
+</body>
+</html>

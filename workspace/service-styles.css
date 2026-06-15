@@ -1,0 +1,1114 @@
+/* ============================================================
+   SERVICE-STYLES.CSS - Dedicated styles for service pages only
+   This file only affects pages with class="service-page"
+   ============================================================ */
+
+/* Service Page Container */
+.service-page .service-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ==================== SERVICE HERO SECTION ==================== */
+.service-page .service-hero {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, var(--primary) 100%);
+  position: relative;
+  padding: 8rem 2rem 6rem;
+  margin-top: 70px;
+  overflow: hidden;
+}
+
+.service-page .service-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+  opacity: 0.3;
+}
+
+.service-page .service-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.2) 0%, transparent 50%),
+              radial-gradient(circle at 80% 50%, rgba(31, 75, 237, 0.2) 0%, transparent 50%);
+}
+
+.service-page .service-hero-content {
+  max-width: 900px;
+  text-align: center;
+  color: white;
+  position: relative;
+  z-index: 2;
+}
+
+
+.service-page .service-hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  color: white;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.service-page .service-hero-description {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  opacity: 0.95;
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.service-page .service-hero-cta {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ==================== BUTTONS ==================== */
+.service-page .btn-service-primary,
+.service-page .btn-service-primary-large {
+  background: white;
+  color: var(--primary);
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border: 2px solid white;
+}
+
+.service-page .btn-service-primary-large {
+  padding: 1.2rem 3rem;
+  font-size: 1.1rem;
+}
+
+.service-page .btn-service-primary:hover,
+.service-page .btn-service-primary-large:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  background: transparent;
+  color: white;
+}
+
+.service-page .btn-service-secondary,
+.service-page .btn-service-outline-large {
+  background: transparent;
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.service-page .btn-service-outline-large {
+  padding: 1.2rem 3rem;
+  font-size: 1.1rem;
+}
+
+.service-page .btn-service-secondary:hover,
+.service-page .btn-service-outline-large:hover {
+  border-color: white;
+  transform: translateY(-3px);
+  background: white;
+  color: var(--primary);
+}
+
+/* ==================== SECTION INTRO ==================== */
+/* ==================== SECTION INTRO - FADE DOWN ==================== */
+
+.service-page .section-intro {
+  text-align: center;
+  margin-bottom: 4rem;
+  
+  /* Add padding to prevent overlap with header */
+  padding-top: 80px;
+  
+  /* Ensure proper stacking context */
+  position: relative;
+  z-index: 1;
+}
+
+.service-page .section-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+  animation: pulse 2s ease-in-out infinite;
+  animation-play-state: paused;
+}
+
+.service-page .section-intro.animate .section-badge {
+  animation-play-state: running;
+}
+
+.service-page .section-intro h2 {
+  font-size: 2.75rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+  color: var(--gray);
+  animation: fadeInDown 0.8s ease-out 0.1s both;
+  animation-play-state: paused;
+}
+
+.service-page .section-intro.animate h2 {
+  animation-play-state: running;
+}
+
+.service-page .section-lead {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--gray);
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0.85;
+  animation: fadeInDown 0.8s ease-out 0.2s both;
+  animation-play-state: paused;
+}
+
+.service-page .section-intro.animate .section-lead {
+  animation-play-state: running;
+}
+/* ==================== SERVICE OVERVIEW ==================== */
+.service-page .service-overview {
+  padding: 6rem 0;
+  background: var(--white);
+}
+
+.service-page .service-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.service-page .feature-card {
+  background: var(--light-gray);
+  padding: 2.5rem;
+  border-radius: 20px;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid var(--border-gray);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-page .feature-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), #3b82f6);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.service-page .feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(31, 75, 237, 0.15);
+  border-color: var(--primary);
+}
+
+.service-page .feature-card:hover::before {
+  transform: scaleX(1);
+}
+
+.service-page .feature-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: all 0.4s ease;
+}
+
+.service-page .feature-card:hover .feature-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.service-page .feature-icon i {
+  font-size: 2rem;
+  color: white;
+}
+
+.service-page .feature-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--gray);
+}
+
+.service-page .feature-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--gray);
+  opacity: 0.8;
+}
+
+/* ==================== PROCESS TIMELINE ==================== */
+.service-page .service-process {
+  padding: 6rem 0;
+  background: var(--light-gray);
+}
+
+.service-page .process-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.service-page .process-timeline::before {
+  content: "";
+  position: absolute;
+  left: 30px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--primary), #3b82f6);
+  border-radius: 3px;
+}
+
+.service-page .process-step {
+  display: flex;
+  gap: 2.5rem;
+  margin-bottom: 4rem;
+  position: relative;
+  align-items: flex-start;
+}
+
+.service-page .process-step:last-child {
+  margin-bottom: 0;
+}
+
+.service-page .step-number {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  box-shadow: 0 5px 20px rgba(31, 75, 237, 0.3);
+  position: relative;
+  z-index: 2;
+}
+
+.service-page .step-content {
+  flex: 1;
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 15px;
+  border: 1px solid var(--border-gray);
+  transition: all 0.3s ease;
+}
+
+.service-page .step-content:hover {
+  transform: translateX(10px);
+  box-shadow: 0 10px 30px rgba(31, 75, 237, 0.1);
+}
+
+.service-page .step-content h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--gray);
+}
+
+.service-page .step-content p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--gray);
+  opacity: 0.8;
+}
+
+/* ==================== TECHNOLOGIES ==================== */
+.service-page .service-technologies {
+  padding: 6rem 0;
+  background: var(--white);
+}
+
+.service-page .tech-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.service-page .tech-category {
+  background: var(--light-gray);
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid var(--border-gray);
+  transition: all 0.3s ease;
+}
+
+.service-page .tech-category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(31, 75, 237, 0.1);
+}
+
+.service-page .tech-category h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--gray);
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--primary);
+}
+
+.service-page .tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.service-page .tech-tag {
+  background: var(--white);
+  color: var(--gray);
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: 1px solid var(--border-gray);
+  transition: all 0.3s ease;
+}
+
+.service-page .tech-tag:hover {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(31, 75, 237, 0.2);
+}
+
+/* ==================== CTA SECTION ==================== */
+.service-page .service-cta {
+  padding: 6rem 0 4rem 0;
+  background: linear-gradient(135deg, #1e40af 0%, var(--primary) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-page .service-cta::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23dots)"/></svg>');
+}
+
+.service-page .cta-content {
+  text-align: center;
+  color: white;
+  position: relative;
+  z-index: 2;
+}
+
+.service-page .cta-content h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.service-page .cta-content p {
+  font-size: 1.3rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.95;
+}
+
+.service-page .cta-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ==================== DARK THEME ADJUSTMENTS ==================== */
+[data-theme="dark"] .service-page .feature-card,
+[data-theme="dark"] .service-page .step-content,
+[data-theme="dark"] .service-page .tech-category {
+  background: #2a2a2a;
+  border-color: #3a3a3a;
+}
+
+[data-theme="dark"] .service-page .tech-tag {
+  background: #2a2a2a;
+}
+
+[data-theme="dark"] .service-page .tech-tag:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+/* ==================== SOFTWARE PAGE - CONTENT HIGHLIGHT ==================== */
+.service-page .content-highlight {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  margin-top: 4rem;
+  padding: 3rem;
+  background: var(--light-gray);
+  border-radius: 20px;
+  border: 1px solid var(--border-gray);
+}
+
+.service-page .highlight-content {
+  display: flex;
+  gap: 2rem;
+}
+
+.service-page .highlight-icon {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-page .highlight-icon i {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.service-page .highlight-text h3 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--gray);
+}
+
+.service-page .highlight-text p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--gray);
+  opacity: 0.85;
+}
+
+.service-page .highlight-image {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(31, 75, 237, 0.15);
+}
+
+.service-page .highlight-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.service-page .highlight-image:hover img {
+  transform: scale(1.05);
+}
+
+/* ==================== SOFTWARE PAGE - SOLUTIONS GRID ==================== */
+.service-page .service-solutions {
+  padding: 6rem 0;
+  background: var(--light-gray);
+}
+
+.service-page .solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.service-page .solution-card {
+  background: var(--white);
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid var(--border-gray);
+  position: relative;
+  transition: all 0.4s ease;
+}
+
+.service-page .solution-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  opacity: 0;
+  border-radius: 20px;
+  transition: opacity 0.4s ease;
+  z-index: 0;
+}
+
+.service-page .solution-card:hover::before {
+  opacity: 0.05;
+}
+
+.service-page .solution-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(31, 75, 237, 0.2);
+  border-color: var(--primary);
+}
+
+.service-page .solution-number {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--primary);
+  opacity: 0.1;
+  z-index: 1;
+}
+
+.service-page .solution-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 2;
+  transition: all 0.4s ease;
+}
+
+.service-page .solution-card:hover .solution-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.service-page .solution-icon i {
+  font-size: 2rem;
+  color: white;
+}
+
+.service-page .solution-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--gray);
+  position: relative;
+  z-index: 2;
+}
+
+.service-page .solution-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--gray);
+  opacity: 0.8;
+  position: relative;
+  z-index: 2;
+}
+
+/* ==================== SOFTWARE PAGE - METHODOLOGY GRID ==================== */
+.service-page .service-methodology {
+  padding: 6rem 0;
+  background: var(--white);
+}
+
+.service-page .methodology-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.service-page .methodology-card {
+  background: var(--light-gray);
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid var(--border-gray);
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.service-page .methodology-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(31, 75, 237, 0.15);
+  border-color: var(--primary);
+}
+
+.service-page .methodology-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  transition: all 0.4s ease;
+}
+
+.service-page .methodology-card:hover .methodology-icon {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(31, 75, 237, 0.3);
+}
+
+.service-page .methodology-icon i {
+  font-size: 2rem;
+  color: white;
+}
+
+.service-page .methodology-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--gray);
+}
+
+.service-page .methodology-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--gray);
+  opacity: 0.8;
+}
+
+/* ==================== BUSINESS PAGE - CONSULTATION VALUE ==================== */
+.service-page .consultation-value {
+  margin-top: 3rem;
+}
+
+.service-page .value-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.service-page .value-card {
+  background: var(--light-gray);
+  padding: 2rem;
+  border-radius: 15px;
+  border: 1px solid var(--border-gray);
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.service-page .value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(31, 75, 237, 0.15);
+  border-color: var(--primary);
+}
+
+.service-page .value-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  transition: all 0.4s ease;
+}
+
+.service-page .value-card:hover .value-icon {
+  transform: scale(1.1);
+}
+
+.service-page .value-icon i {
+  font-size: 1.8rem;
+  color: white;
+}
+
+.service-page .value-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--gray);
+}
+
+.service-page .value-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--gray);
+  opacity: 0.8;
+}
+
+.service-page .value-highlight {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  background: var(--white);
+  padding: 3rem;
+  border-radius: 20px;
+  border: 2px solid var(--primary);
+  box-shadow: 0 10px 30px rgba(31, 75, 237, 0.1);
+}
+
+.service-page .value-highlight-content h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: var(--primary);
+}
+
+.service-page .value-highlight-content p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--gray);
+  opacity: 0.85;
+}
+
+.service-page .value-highlight-image {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(31, 75, 237, 0.2);
+}
+
+.service-page .value-highlight-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.service-page .value-highlight-image:hover img {
+  transform: scale(1.05);
+}
+
+/* ==================== BUSINESS PAGE - SERVICES SHOWCASE ==================== */
+.service-page .consultation-services {
+  padding: 6rem 0;
+  background: var(--light-gray);
+}
+
+.service-page .services-showcase {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.service-page .showcase-card {
+  background: var(--white);
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid var(--border-gray);
+  transition: all 0.4s ease;
+}
+
+.service-page .showcase-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(31, 75, 237, 0.2);
+  border-color: var(--primary);
+}
+
+.service-page .showcase-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.service-page .showcase-icon {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--primary), #3b82f6);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+}
+
+.service-page .showcase-card:hover .showcase-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.service-page .showcase-icon i {
+  font-size: 1.8rem;
+  color: white;
+}
+
+.service-page .showcase-header h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--gray);
+  line-height: 1.4;
+}
+
+.service-page .showcase-card > p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--gray);
+  opacity: 0.85;
+  margin-bottom: 1.5rem;
+}
+
+.service-page .showcase-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-page .showcase-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+  color: var(--gray);
+}
+
+.service-page .showcase-features i {
+  color: var(--primary);
+  font-size: 1rem;
+}
+
+/* ==================== BUSINESS PAGE - INDUSTRIES ==================== */
+.service-page .service-industries {
+  padding: 6rem 0;
+  background: var(--white);
+}
+
+.service-page .industries-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  justify-content: center;
+  margin-top: 3rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.service-page .industry-tag {
+  background: var(--light-gray);
+  color: var(--gray);
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 1px solid var(--border-gray);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.service-page .industry-tag i {
+  color: var(--primary);
+  font-size: 1.2rem;
+}
+
+.service-page .industry-tag:hover {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(31, 75, 237, 0.25);
+}
+
+.service-page .industry-tag:hover i {
+  color: white;
+}
+
+/* ==================== DARK THEME ADJUSTMENTS ==================== */
+[data-theme="dark"] .service-page .content-highlight,
+[data-theme="dark"] .service-page .solution-card,
+[data-theme="dark"] .service-page .methodology-card,
+[data-theme="dark"] .service-page .value-card,
+[data-theme="dark"] .service-page .value-highlight,
+[data-theme="dark"] .service-page .showcase-card,
+[data-theme="dark"] .service-page .industry-tag {
+  background: #2a2a2a;
+  border-color: #3a3a3a;
+}
+
+[data-theme="dark"] .service-page .highlight-text p,
+[data-theme="dark"] .service-page .solution-card p,
+[data-theme="dark"] .service-page .methodology-card p,
+[data-theme="dark"] .service-page .value-card p,
+[data-theme="dark"] .service-page .value-highlight-content p,
+[data-theme="dark"] .service-page .showcase-card > p {
+  opacity: 0.9;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 1024px) {
+  .service-page .content-highlight,
+  .service-page .value-highlight {
+    grid-template-columns: 1fr;
+  }
+
+  .service-page .highlight-image,
+  .service-page .value-highlight-image {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-page .service-hero {
+    padding: 6rem 1.5rem 4rem;
+    min-height: 60vh;
+  }
+
+  .service-page .service-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .service-page .service-hero-description {
+    font-size: 1.1rem;
+  }
+
+  .service-page .service-hero-cta {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-page .btn-service-primary,
+  .service-page .btn-service-secondary,
+  .service-page .btn-service-primary-large,
+  .service-page .btn-service-outline-large {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+
+  .service-page .section-intro h2 {
+    font-size: 2rem;
+  }
+
+  .service-page .section-lead {
+    font-size: 1.05rem;
+  }
+
+  .service-page .service-features-grid,
+  .service-page .solutions-grid,
+  .service-page .methodology-grid,
+  .service-page .services-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .service-page .content-highlight,
+  .service-page .value-cards {
+    padding: 2rem;
+  }
+
+  .service-page .highlight-content {
+    flex-direction: column;
+  }
+
+  .service-page .process-timeline::before {
+    left: 20px;
+  }
+
+  .service-page .step-number {
+    width: 50px;
+    height: 50px;
+    font-size: 1.1rem;
+  }
+
+  .service-page .process-step {
+    gap: 1.5rem;
+  }
+
+  .service-page .tech-categories {
+    grid-template-columns: 1fr;
+  }
+
+  .service-page .cta-content h2 {
+    font-size: 2rem;
+  }
+
+  .service-page .cta-content p {
+    font-size: 1.1rem;
+  }
+
+  .service-page .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-page .industries-grid {
+    gap: 1rem;
+  }
+
+  .service-page .industry-tag {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-page .service-hero h1 {
+    font-size: 2rem;
+  }
+
+  .service-page .breadcrumb {
+    font-size: 0.85rem;
+  }
+
+  .service-page .service-container {
+    padding: 0 1rem;
+  }
+
+  .service-page .feature-card,
+  .service-page .step-content,
+  .service-page .tech-category,
+  .service-page .solution-card,
+  .service-page .methodology-card,
+  .service-page .value-card,
+  .service-page .showcase-card {
+    padding: 1.5rem;
+  }
+
+  .service-page .content-highlight,
+  .service-page .value-highlight {
+    padding: 1.5rem;
+  }
+
+  .service-page .solution-number {
+    font-size: 2rem;
+  }
+
+  .service-page .showcase-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Website Development - The DBC Corporation</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="service-styles.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  <link rel="stylesheet" href="service-animations.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="shortcut icon" href="Media/icon.png" />
+</head>
+<body data-theme="light" class="service-page">
+  
+   <!-- PRELOADER -->
+      <div id="preloader">
+        <div class="preloader-content">
+          <img src="Media/asset.png" alt="The DBC Corporation" class="preloader-logo" id="preloader-logo">
+          <div class="preloader-spinner"></div>
+          <p class="preloader-text">Loading Excellence...</p>
+        </div>
+      </div>
+
+  <div class="cursor"></div>
+
+  <div id="scroll-up" class="scroll-up">
+  <div class="scroll-up-inner">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+</div>
+
+  <!-- Header (keeps main page styles) -->
+  <header class="header">
+    <nav>
+        <div class="logo-container">
+          <a href="index.html">
+            <img src="Media/asset.png"  alt="Logo" class="logo-img" id="main-logo" data-logo-light="Media/asset.png" data-logo-dark="Media/assetwhite.png"/>
+          </a>
+        </div>
+
+        <ul class="nav-pills" id="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+
+            <!-- Services with dropdown -->
+            <li class="dropdown">
+            <a href="index.html#services" class="drop-trigger">Services <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+                <li><a href="web.html">Web Development</a></li>
+                <li><a href="software.html">Software Development</a></li>
+                <li><a href="business.html">Business Consulting</a></li>
+            </ul>
+            </li>
+
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+  </header>
+
+  <!-- Service Hero Section -->
+  <section class="service-hero">
+    <div class="service-hero-overlay"></div>
+    <div class="service-hero-content">
+      <h1>Custom Website Development</h1>
+      <p class="service-hero-description">
+        Transform your digital presence with stunning, responsive websites that captivate your audience and drive business growth. We craft pixel-perfect, performance-optimized web experiences tailored to your brand.
+      </p>
+      <div class="service-hero-cta">
+        <a href="#service-details" class="btn-service-primary">Explore Our Process</a>
+        <a href="#contact-section" class="btn-service-secondary">Get a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Overview -->
+  <section id="service-details" class="service-overview">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">What We Offer</span>
+        <h2>Websites That Work As Hard As You Do</h2>
+        <p class="section-lead">
+          Your website is often the first impression customers have of your business. We create digital experiences that not only look beautiful but also convert visitors into customers and drive measurable results.
+        </p>
+      </div>
+
+      <div class="service-features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Responsive Design</h3>
+          <p>Flawless experiences across all devices - from smartphones to desktops. Your site will look perfect everywhere.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <h3>Lightning Fast</h3>
+          <p>Optimized for speed with modern technologies. Fast loading times mean better user experience and SEO rankings.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-search"></i>
+          </div>
+          <h3>SEO Optimized</h3>
+          <p>Built with search engines in mind. Get discovered by your target audience with proper SEO implementation.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Secure & Reliable</h3>
+          <p>Enterprise-grade security measures to protect your data and maintain customer trust at all times.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3>Custom Design</h3>
+          <p>Unique designs that reflect your brand identity. No templates - every pixel crafted specifically for you.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>Ongoing Support</h3>
+          <p>Continuous maintenance and support to keep your website running smoothly and up-to-date.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Process -->
+  <section class="service-process">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">How We Work</span>
+        <h2>Our Development Process</h2>
+        <p class="section-lead">
+          A transparent, collaborative approach that keeps you involved every step of the way.
+        </p>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Discovery & Planning</h3>
+            <p>We dive deep into understanding your business goals, target audience, and project requirements. This phase includes competitor analysis, user research, and strategic planning.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Design & Prototyping</h3>
+            <p>Our designers create wireframes and high-fidelity mockups that bring your vision to life. You'll see exactly how your website will look before development begins.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Development</h3>
+            <p>Clean, efficient code built with modern technologies. We develop responsive, fast-loading websites with seamless functionality across all devices and browsers.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Testing & Quality Assurance</h3>
+            <p>Rigorous testing across devices, browsers, and scenarios ensures your website performs flawlessly. We catch and fix issues before launch.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>Launch & Support</h3>
+            <p>Smooth deployment to production with ongoing monitoring and support. We're here to help your website succeed long after launch.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technologies -->
+  <section class="service-technologies">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">Technology Stack</span>
+        <h2>Built With Modern Technologies</h2>
+        <p class="section-lead">
+          We leverage cutting-edge tools and frameworks to deliver exceptional results.
+        </p>
+      </div>
+
+      <div class="tech-categories">
+        <div class="tech-category">
+          <h3>Frontend</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Vue.js</span>
+            <span class="tech-tag">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="tech-category">
+          <h3>Backend</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">PHP</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="tech-category">
+          <h3>CMS & Platforms</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">WordPress</span>
+            <span class="tech-tag">Shopify</span>
+            <span class="tech-tag">Webflow</span>
+            <span class="tech-tag">Strapi</span>
+            <span class="tech-tag">Contentful</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="contact-section" class="service-cta">
+    <div class="service-container">
+      <div class="cta-content">
+        <h2>Ready to Build Your Dream Website?</h2>
+        <p>Let's discuss your project and create something amazing together.</p>
+        <div class="cta-buttons">
+          <a href="index.html#contact" class="btn-service-outline-large">Start Your Project</a>
+          <a href="tel:+917356126645" class="btn-service-outline-large">
+            <i class="fas fa-phone"></i> Call Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer dark-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-branding">
+          <img src="Media/assetwhite.png" alt="The DBC Corporation" class="footer-logo-img" />
+          <p>The Trailblazer in Business Innovation</p>
+        </div>
+
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=61581627479634" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://youtube.com/@thedbccorporation" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com/DbcThe41058" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.linkedin.com/company/thedbccorporation" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/thedbccorporation" target="_blank"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 The DBC Corporation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script src="service-animations.js" defer></script>
+   <!-- ============================================= -->
+    <!-- CHATBOT WIDGET INTEGRATION (Fixed & Optimized) -->
+    <!-- ============================================= -->
+
+    <!-- Floating Chat Icon (Vertically centered on right) -->
+   <div id="chatbot-icon">💬</div>
+
+    <!-- Chatbot Popup -->
+    <div id="chatbot-popup">
+      <div id="chatbot-header">
+        DBC Assistant
+        <span id="chatbot-close">✖</span>
+      </div>
+      <iframe src="chatbot.html" id="chatbot-iframe" loading="lazy"></iframe>
+    </div>
+
+    <style>
+      /* Icon - bottom-left corner */
+      #chatbot-icon {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        width: 56px;
+        height: 56px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 26px;
+        background: rgb(31, 75, 237);
+        color: #fff;
+        border-radius: 50%;
+        box-shadow: 0 10px 25px rgba(31, 75, 237, 0.3);
+        cursor: pointer;
+        z-index: 10000;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      #chatbot-icon:hover {
+        transform: scale(1.15);
+        box-shadow: 0 20px 40px rgba(31, 75, 237, 0.5);
+        left: 15px; /* slight push left on hover */
+      }
+
+      /* Popup - appears above the icon, aligned to the left */
+      #chatbot-popup {
+        position: fixed;
+        bottom: 90px;
+        left: 20px;
+        width: 360px;
+        height: 520px;
+        background: white;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.18);
+        z-index: 10000;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(20px) scale(0.95);
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* Open state - smooth slide-up + fade + scale */
+      #chatbot-popup.open {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+
+      #chatbot-header {
+        background: linear-gradient(135deg, #1e2a44, #2b3f67);
+        color: white;
+        padding: 14px 16px;
+        font-weight: 600;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      #chatbot-close {
+        cursor: pointer;
+        font-size: 20px;
+        opacity: 0.9;
+        transition: opacity 0.2s;
+      }
+
+      #chatbot-close:hover { opacity: 1; }
+
+      #chatbot-iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        flex: 1;
+      }
+
+      /* Mobile adjustments */
+      @media (max-width: 768px) {
+        #chatbot-popup {
+          left: 10px;
+          right: 10px;
+          width: auto;
+          height: 70vh;
+          max-height: 600px;
+          bottom: 90px;
+        }
+        #chatbot-icon {
+          left: 20px;
+        }
+        #chatbot-icon:hover {
+          left: 20px;
+        }
+      }
+    </style>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const icon = document.getElementById('chatbot-icon');
+        const popup = document.getElementById('chatbot-popup');
+        const closeBtn = document.getElementById('chatbot-close');
+
+        // Open with animation
+        icon.onclick = (e) => {
+          e.stopPropagation();
+          popup.classList.add('open');
+          icon.style.opacity = '0.4';
+        };
+
+        // Close with animation
+        const closeChat = () => {
+          popup.classList.remove('open');
+          icon.style.opacity = '1';
+        };
+
+        closeBtn.onclick = (e) => {
+          e.stopPropagation();
+          closeChat();
+        };
+
+        // Listen for close message from iframe
+        window.addEventListener('message', (event) => {
+          if (event.data === 'closeChatbot') {
+            closeChat();
+          }
+        });
+
+        // Close on outside click
+        document.addEventListener('click', (e) => {
+          if (!popup.contains(e.target) && e.target !== icon && popup.classList.contains('open')) {
+            closeChat();
+          }
+        });
+
+        popup.onclick = (e) => e.stopPropagation();
+      });
+    </script>
+  <!-- ============================================= -->
+  <!-- END CHATBOT WIDGET INTEGRATION -->
+</body>
+</html>

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The DBC Corporation - Custom Website & Applications</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <link rel="stylesheet" href="index-anime.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="shortcut icon" href="Media/icon.png" />
+  </head>
+  <body data-theme="light" class="service-page">
+    <!-- PRELOADER -->
+      <div id="preloader">
+        <div class="preloader-content">
+          <img src="Media/asset.png" alt="The DBC Corporation" class="preloader-logo" id="preloader-logo">
+          <div class="preloader-spinner"></div>
+          <p class="preloader-text">Loading Excellence...</p>
+        </div>
+      </div>
+
+    <div class="cursor"></div>
+
+    <!-- Scroll Up Button -->
+    <div id="scroll-up" class="scroll-up">
+      <div class="scroll-up-inner">
+        <i class="fas fa-arrow-up"></i>
+      </div>
+    </div>
+
+    <header class="header">
+      <nav>
+        <div class="logo-container">
+          <a href="index.html">
+            <img src="Media/asset.png"  alt="Logo" class="logo-img" id="main-logo" data-logo-light="Media/asset.png" data-logo-dark="Media/assetwhite.png"/>
+          </a>
+        </div>
+
+        <ul class="nav-pills" id="nav-links">
+          <li><a href="index.html#home">Home</a></li>
+
+          <!-- Services with dropdown -->
+          <li class="dropdown">
+            <a href="index.html#services" class="drop-trigger">Services <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="web.html">Web Development</a></li>
+              <li><a href="software.html">Software Development</a></li>
+              <li><a href="business.html">Business Consulting</a></li>
+            </ul>
+          </li>
+
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle theme"
+        >
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <div class="menu-toggle" id="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="hero parallax-hero">
+      <div class="hero-gradient"></div>
+      <div class="hero-content animate-text">
+        <h1 class="hero-title">The Trailblazer in Business Innovation</h1>
+        <p class="hero-subtitle">
+          Driving business transformation with cutting-edge AI-powered
+          innovation.<br />
+          <span class="tagline"
+            >"Driving Digital. Building Software. Converting Growth."</span
+          >
+        </p>
+        <div class="cta-buttons">
+          <a href="#services" class="btn btn-glow">Our Services</a>
+          <a href="#contact" class="btn btn-glow">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What We Offer</h2>
+          <p class="section-subtitle">
+            We help businesses grow by building powerful digital solutions
+            tailored to their unique goals.
+          </p>
+        </div>
+
+        <div class="services-container">
+          <!-- Service 1 -->
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="service-content">
+              <h3>Custom Software Development</h3>
+              <p>
+                Custom software solutions tailored to your business needs, from
+                backend systems to mobile apps.
+              </p>
+              <a href="software.html" class="service-link">Learn More →</a>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-globe"></i>
+            </div>
+            <div class="service-content">
+              <h3>Custom Websites Development</h3>
+              <p>
+                Visually stunning, responsive websites that reflect your brand
+                and engage your audience.
+              </p>
+              <a href="web.html" class="service-link">Learn More →</a>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="service-content">
+              <h3>Strategic Business Consultation</h3>
+              <p>
+                Strategic guidance to help you scale, optimize operations, and
+                unlock new growth opportunities.
+              </p>
+              <a href="business.html" class="service-link">Learn More →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products-section gradient-section">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <h2>Products & Platforms</h2>
+          <p class="section-subtitle">
+            We're crafting powerful tools and platforms to transform how
+            businesses operate. Launching soon.
+          </p>
+        </div>
+        <div class="coming-soon-orb animate-on-scroll">
+          <i class="fas fa-rocket"></i>
+          <h3>Stay Tuned</h3>
+          <p>Exciting products coming your way.</p>
+        </div>
+      </div>
+    </section>
+
+  <section id="contact" class="contact-section glass-section">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <h2>Contact Us</h2>
+      <p class="section-subtitle">
+        Have questions or ready to start your project? Reach out to us today.
+      </p>
+    </div>
+    <div class="contact-wrapper glass-card">
+      <div class="contact-info">
+        <h3>Get In Touch</h3>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Manorama Memorial Building, Aysha Rd, Thammanam,<br>Ernakulam, Kerala</span>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <span>+91 73561 26645</span>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>info@thedbccorporation.com</span>
+        </div>
+      </div>
+      <form id="contact-form" class="contact-form glass-form" novalidate>
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Email Address" required />
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <input type="tel" name="phone" placeholder="Mobile Number (10 digits)" maxlength="10" required />
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <input type="text" name="subject" placeholder="Subject" required />
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+          <span class="error-msg"></span>
+        </div>
+        <!-- Hidden honeypot field (anti-spam) -->
+        <div style="position:absolute; left:-9999px;">
+          <input type="text" name="honeypot" tabindex="-1" autocomplete="off" />
+        </div>
+        <button type="submit" class="btn btn-glow">
+          Send Message
+        </button>
+        <div class="form-status" style="margin-top:15px; font-weight:500; text-align:center;"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+    <footer class="footer dark-footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- LEFT: Quick Links -->
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- CENTER: Branding -->
+          <div class="footer-branding">
+            <img
+              src="Media/assetwhite.png"
+              alt="The DBC Corporation"
+              class="footer-logo-img"
+            />
+            <p>The Trailblazer in Business Innovation</p>
+          </div>
+
+          <!-- RIGHT: Social Media -->
+          <div class="footer-social">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+              <a
+                href="https://www.facebook.com/profile.php?id=61581627479634"
+                target="_blank"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="https://youtube.com/@thedbccorporation" target="_blank"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a href="https://x.com/DbcThe41058" target="_blank"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/company/thedbccorporation"
+                target="_blank"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/thedbccorporation"
+                target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 The Dbc Corporation. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+    <script src="index-anime.js" defer></script>
+
+    <!-- ============================================= -->
+    <!-- CHATBOT WIDGET INTEGRATION (Fixed & Optimized) -->
+    <!-- ============================================= -->
+
+    <!-- Floating Chat Icon (Vertically centered on right) -->
+   <div id="chatbot-icon">💬</div>
+
+    <!-- Chatbot Popup -->
+    <div id="chatbot-popup">
+      <div id="chatbot-header">
+        DBC Assistant
+        <span id="chatbot-close">✖</span>
+      </div>
+      <iframe src="chatbot.html" id="chatbot-iframe" loading="lazy"></iframe>
+    </div>
+
+    <style>
+      /* Icon - bottom-left corner */
+      #chatbot-icon {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        width: 56px;
+        height: 56px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 26px;
+        background: rgb(31, 75, 237);
+        color: #fff;
+        border-radius: 50%;
+        box-shadow: 0 10px 25px rgba(31, 75, 237, 0.3);
+        cursor: pointer;
+        z-index: 10000;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      #chatbot-icon:hover {
+        transform: scale(1.15);
+        box-shadow: 0 20px 40px rgba(31, 75, 237, 0.5);
+        left: 15px; /* slight push left on hover */
+      }
+
+      /* Popup - appears above the icon, aligned to the left */
+      #chatbot-popup {
+        position: fixed;
+        bottom: 90px;
+        left: 20px;
+        width: 360px;
+        height: 520px;
+        background: white;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.18);
+        z-index: 10000;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(20px) scale(0.95);
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* Open state - smooth slide-up + fade + scale */
+      #chatbot-popup.open {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+
+      #chatbot-header {
+        background: linear-gradient(135deg, #1e2a44, #2b3f67);
+        color: white;
+        padding: 14px 16px;
+        font-weight: 600;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      #chatbot-close {
+        cursor: pointer;
+        font-size: 20px;
+        opacity: 0.9;
+        transition: opacity 0.2s;
+      }
+
+      #chatbot-close:hover { opacity: 1; }
+
+      #chatbot-iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        flex: 1;
+      }
+
+      /* Mobile adjustments */
+      @media (max-width: 768px) {
+        #chatbot-popup {
+          left: 10px;
+          right: 10px;
+          width: auto;
+          height: 70vh;
+          max-height: 600px;
+          bottom: 90px;
+        }
+        #chatbot-icon {
+          left: 20px;
+        }
+        #chatbot-icon:hover {
+          left: 20px;
+        }
+      }
+    </style>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const icon = document.getElementById('chatbot-icon');
+        const popup = document.getElementById('chatbot-popup');
+        const closeBtn = document.getElementById('chatbot-close');
+
+        // Open with animation
+        icon.onclick = (e) => {
+          e.stopPropagation();
+          popup.classList.add('open');
+          icon.style.opacity = '0.4';
+        };
+
+        // Close with animation
+        const closeChat = () => {
+          popup.classList.remove('open');
+          icon.style.opacity = '1';
+        };
+
+        closeBtn.onclick = (e) => {
+          e.stopPropagation();
+          closeChat();
+        };
+
+        // Listen for close message from iframe
+        window.addEventListener('message', (event) => {
+          if (event.data === 'closeChatbot') {
+            closeChat();
+          }
+        });
+
+        // Close on outside click
+        document.addEventListener('click', (e) => {
+          if (!popup.contains(e.target) && e.target !== icon && popup.classList.contains('open')) {
+            closeChat();
+          }
+        });
+
+        popup.onclick = (e) => e.stopPropagation();
+      });
+    </script>
+  <!-- ============================================= -->
+  <!-- END CHATBOT WIDGET INTEGRATION -->
+  </body>
+</html>

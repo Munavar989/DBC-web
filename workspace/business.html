@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Consultation - The DBC Corporation</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="service-styles.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  <link rel="stylesheet" href="service-animations.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="shortcut icon" href="Media/icon.png" />
+</head>
+<body data-theme="light" class="service-page">
+  
+   <!-- PRELOADER -->
+      <div id="preloader">
+        <div class="preloader-content">
+          <img src="Media/asset.png" alt="The DBC Corporation" class="preloader-logo" id="preloader-logo">
+          <div class="preloader-spinner"></div>
+          <p class="preloader-text">Loading Excellence...</p>
+        </div>
+      </div>
+
+  <div class="cursor"></div>
+
+  <div id="scroll-up" class="scroll-up">
+  <div class="scroll-up-inner">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+</div>
+
+  <!-- Header -->
+  <header class="header">
+    <nav>
+        <div class="logo-container">
+          <a href="index.html">
+            <img src="Media/asset.png"  alt="Logo" class="logo-img" id="main-logo" data-logo-light="Media/asset.png" data-logo-dark="Media/assetwhite.png"/>
+          </a>
+        </div>
+
+        <ul class="nav-pills" id="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+
+            <!-- Services with dropdown -->
+            <li class="dropdown">
+            <a href="index.html#services" class="drop-trigger">Services <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+                <li><a href="web.html">Web Development</a></li>
+                <li><a href="software.html">Software Development</a></li>
+                <li><a href="business.html">Business Consulting</a></li>
+            </ul>
+            </li>
+
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+  </header>
+
+  <!-- Service Hero Section -->
+  <section class="service-hero">
+    <div class="service-hero-overlay"></div>
+    <div class="service-hero-content">
+      <h1>Strategic Business Consultation</h1>
+      <p class="service-hero-description">
+        Strategic insights. Measurable impact. Unlock growth with expert guidance tailored to your business. We help you navigate challenges, seize opportunities, and build sustainable competitive advantages.
+      </p>
+      <div class="service-hero-cta">
+        <a href="#service-details" class="btn-service-primary">Explore Our Approach</a>
+        <a href="#contact-section" class="btn-service-secondary">Schedule Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Overview -->
+  <section id="service-details" class="service-overview">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">Strategic Excellence</span>
+        <h2>Accelerating Growth Through Expert Guidance</h2>
+        <p class="section-lead">
+          At The DBC Corporation, our business consulting services are designed to help organizations identify opportunities, optimize operations, and accelerate growth. We work closely with startups, SMEs, and enterprises to develop actionable strategies that are practical, scalable, and aligned with long-term goals. From market analysis to financial modeling, we provide the tools and insights needed to succeed in today's competitive landscape.
+        </p>
+      </div>
+
+      <!-- Why Consultation Matters -->
+      <div class="consultation-value">
+        <div class="value-cards">
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Drive Growth</h3>
+            <p>Identify and capitalize on opportunities that accelerate revenue and market expansion.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>Strategic Clarity</h3>
+            <p>Gain clear direction with data-driven insights and expert perspective on complex challenges.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Risk Mitigation</h3>
+            <p>Make informed decisions that reduce uncertainty and protect your business interests.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>Operational Excellence</h3>
+            <p>Streamline processes and optimize resource allocation for maximum efficiency.</p>
+          </div>
+        </div>
+
+        <!-- <div class="value-highlight">
+          <div class="value-highlight-content">
+            <h3>Why Strategic Consultation Matters</h3>
+            <p>
+              In today's dynamic and unpredictable market, expert business consulting provides a critical advantage. Our consultants offer fresh perspectives and data-driven insights that uncover hidden challenges and growth opportunities. Whether you're launching a new venture, restructuring operations, or expanding into new markets, strategic guidance helps reduce risk, increase efficiency, and boost profitability. Partnering with The DBC Corporation ensures that your business decisions are informed, intentional, and impactful.
+            </p>
+          </div>
+          <div class="value-highlight-image">
+            <img src="Media/business2.jpg" alt="Strategic Consultation" />
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultation Services -->
+  <section class="consultation-services">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">Our Expertise</span>
+        <h2>Comprehensive Consultation Services</h2>
+        <p class="section-lead">
+          From strategy development to execution support, we offer end-to-end consulting solutions.
+        </p>
+      </div>
+
+      <div class="services-showcase">
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-chess-knight"></i>
+            </div>
+            <h3>Business Strategy & Growth Planning</h3>
+          </div>
+          <p>Comprehensive strategic planning that aligns your vision with actionable roadmaps for sustainable growth and competitive advantage.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Long-term strategic planning</li>
+            <li><i class="fas fa-check-circle"></i> Growth opportunity analysis</li>
+            <li><i class="fas fa-check-circle"></i> Competitive positioning</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-search-dollar"></i>
+            </div>
+            <h3>Market Research & Analysis</h3>
+          </div>
+          <p>In-depth market intelligence and competitor analysis to help you understand your landscape and identify untapped opportunities.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Market sizing and segmentation</li>
+            <li><i class="fas fa-check-circle"></i> Competitor benchmarking</li>
+            <li><i class="fas fa-check-circle"></i> Customer insights research</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <h3>Business Process Improvement</h3>
+          </div>
+          <p>Optimize workflows, eliminate inefficiencies, and reengineer processes to boost productivity and reduce operational costs.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Process mapping and analysis</li>
+            <li><i class="fas fa-check-circle"></i> Efficiency optimization</li>
+            <li><i class="fas fa-check-circle"></i> Change management support</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-calculator"></i>
+            </div>
+            <h3>Financial Planning & Analysis</h3>
+          </div>
+          <p>Strategic financial guidance including budgeting, forecasting, and financial modeling to ensure fiscal health and growth.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Budget planning and control</li>
+            <li><i class="fas fa-check-circle"></i> Financial forecasting</li>
+            <li><i class="fas fa-check-circle"></i> Investment analysis</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-bullhorn"></i>
+            </div>
+            <h3>Brand & Go-to-Market Strategy</h3>
+          </div>
+          <p>Develop compelling brand positioning and effective go-to-market strategies that resonate with your target audience.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Brand positioning and identity</li>
+            <li><i class="fas fa-check-circle"></i> Marketing strategy development</li>
+            <li><i class="fas fa-check-circle"></i> Launch planning and execution</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <h3>Startup Consulting</h3>
+          </div>
+          <p>Specialized support for startups including business model validation, investor pitch preparation, and scaling strategies.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Business model validation</li>
+            <li><i class="fas fa-check-circle"></i> Pitch deck development</li>
+            <li><i class="fas fa-check-circle"></i> Funding strategy</li>
+          </ul>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-header">
+            <div class="showcase-icon">
+              <i class="fas fa-users-cog"></i>
+            </div>
+            <h3>Organizational Development</h3>
+          </div>
+          <p>Design optimal organizational structures, develop talent strategies, and build high-performing teams aligned with your goals.</p>
+          <ul class="showcase-features">
+            <li><i class="fas fa-check-circle"></i> Organizational design</li>
+            <li><i class="fas fa-check-circle"></i> Talent strategy</li>
+            <li><i class="fas fa-check-circle"></i> Leadership development</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultation Process -->
+  <section class="service-process">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">How We Work</span>
+        <h2>Our Consultation Framework</h2>
+        <p class="section-lead">
+          A proven, collaborative approach that delivers actionable insights and measurable results.
+        </p>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Discovery & Assessment</h3>
+            <p>We begin with a comprehensive assessment of your business, including SWOT analysis, market position evaluation, and stakeholder interviews to understand your unique challenges and opportunities.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Data Analysis & Research</h3>
+            <p>Deep dive into market data, financial metrics, and industry trends. We conduct thorough research and benchmarking to inform our strategic recommendations.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Strategy Development</h3>
+            <p>Collaborative strategy formulation with your leadership team. We develop comprehensive plans with clear objectives, actionable tactics, and measurable KPIs.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Implementation Roadmap</h3>
+            <p>Detailed execution plans with timelines, resource allocation, and milestone tracking. We ensure strategies are practical and achievable.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>Ongoing Support & Optimization</h3>
+            <p>Continuous monitoring, performance tracking, and strategic adjustments. We stay engaged to ensure successful implementation and sustained results.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries We Serve -->
+  <section class="service-industries">
+    <div class="service-container">
+      <div class="section-intro">
+        <span class="section-badge">Industries We Serve</span>
+        <h2>Cross-Industry Expertise</h2>
+        <p class="section-lead">
+          We bring deep expertise across multiple sectors and industries.
+        </p>
+      </div>
+
+      <div class="industries-grid">
+        <div class="industry-tag"><i class="fas fa-laptop-code"></i> Technology & SaaS</div>
+        <div class="industry-tag"><i class="fas fa-shopping-cart"></i> E-commerce & Retail</div>
+        <div class="industry-tag"><i class="fas fa-heartbeat"></i> Healthcare & Wellness</div>
+        <div class="industry-tag"><i class="fas fa-graduation-cap"></i> Education & E-learning</div>
+        <div class="industry-tag"><i class="fas fa-building"></i> Real Estate</div>
+        <div class="industry-tag"><i class="fas fa-utensils"></i> Food & Hospitality</div>
+        <div class="industry-tag"><i class="fas fa-industry"></i> Manufacturing</div>
+        <div class="industry-tag"><i class="fas fa-chart-bar"></i> Financial Services</div>
+        <div class="industry-tag"><i class="fas fa-truck"></i> Logistics & Supply Chain</div>
+        <div class="industry-tag"><i class="fas fa-bolt"></i> Energy & Sustainability</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="contact-section" class="service-cta">
+    <div class="service-container">
+      <div class="cta-content">
+        <h2>Ready to Transform Your Business?</h2>
+        <p>Schedule a consultation and discover how we can help you achieve your goals.</p>
+        <div class="cta-buttons">
+          <a href="index.html#contact" class="btn-service-primary-large">Get Started Today</a>
+          <a href="tel:+917356126645" class="btn-service-outline-large">
+            <i class="fas fa-phone"></i> Call Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer dark-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-branding">
+          <img src="Media/assetwhite.png" alt="The DBC Corporation" class="footer-logo-img" />
+          <p>The Trailblazer in Business Innovation</p>
+        </div>
+
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=61581627479634" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://youtube.com/@thedbccorporation" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com/DbcThe41058" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.linkedin.com/company/thedbccorporation" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/thedbccorporation" target="_blank"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 The DBC Corporation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script src="service-animations.js" defer></script>
+   <!-- ============================================= -->
+    <!-- CHATBOT WIDGET INTEGRATION (Fixed & Optimized) -->
+    <!-- ============================================= -->
+
+    <!-- Floating Chat Icon (Vertically centered on right) -->
+   <div id="chatbot-icon">💬</div>
+
+    <!-- Chatbot Popup -->
+    <div id="chatbot-popup">
+      <div id="chatbot-header">
+        DBC Assistant
+        <span id="chatbot-close">✖</span>
+      </div>
+      <iframe src="chatbot.html" id="chatbot-iframe" loading="lazy"></iframe>
+    </div>
+
+    <style>
+      /* Icon - bottom-left corner */
+      #chatbot-icon {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        width: 56px;
+        height: 56px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 26px;
+        background: rgb(31, 75, 237);
+        color: #fff;
+        border-radius: 50%;
+        box-shadow: 0 10px 25px rgba(31, 75, 237, 0.3);
+        cursor: pointer;
+        z-index: 10000;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      #chatbot-icon:hover {
+        transform: scale(1.15);
+        box-shadow: 0 20px 40px rgba(31, 75, 237, 0.5);
+        left: 15px; /* slight push left on hover */
+      }
+
+      /* Popup - appears above the icon, aligned to the left */
+      #chatbot-popup {
+        position: fixed;
+        bottom: 90px;
+        left: 20px;
+        width: 360px;
+        height: 520px;
+        background: white;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.18);
+        z-index: 10000;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(20px) scale(0.95);
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* Open state - smooth slide-up + fade + scale */
+      #chatbot-popup.open {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+
+      #chatbot-header {
+        background: linear-gradient(135deg, #1e2a44, #2b3f67);
+        color: white;
+        padding: 14px 16px;
+        font-weight: 600;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      #chatbot-close {
+        cursor: pointer;
+        font-size: 20px;
+        opacity: 0.9;
+        transition: opacity 0.2s;
+      }
+
+      #chatbot-close:hover { opacity: 1; }
+
+      #chatbot-iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        flex: 1;
+      }
+
+      /* Mobile adjustments */
+      @media (max-width: 768px) {
+        #chatbot-popup {
+          left: 10px;
+          right: 10px;
+          width: auto;
+          height: 70vh;
+          max-height: 600px;
+          bottom: 90px;
+        }
+        #chatbot-icon {
+          left: 20px;
+        }
+        #chatbot-icon:hover {
+          left: 20px;
+        }
+      }
+    </style>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const icon = document.getElementById('chatbot-icon');
+        const popup = document.getElementById('chatbot-popup');
+        const closeBtn = document.getElementById('chatbot-close');
+
+        // Open with animation
+        icon.onclick = (e) => {
+          e.stopPropagation();
+          popup.classList.add('open');
+          icon.style.opacity = '0.4';
+        };
+
+        // Close with animation
+        const closeChat = () => {
+          popup.classList.remove('open');
+          icon.style.opacity = '1';
+        };
+
+        closeBtn.onclick = (e) => {
+          e.stopPropagation();
+          closeChat();
+        };
+
+        // Listen for close message from iframe
+        window.addEventListener('message', (event) => {
+          if (event.data === 'closeChatbot') {
+            closeChat();
+          }
+        });
+
+        // Close on outside click
+        document.addEventListener('click', (e) => {
+          if (!popup.contains(e.target) && e.target !== icon && popup.classList.contains('open')) {
+            closeChat();
+          }
+        });
+
+        popup.onclick = (e) => e.stopPropagation();
+      });
+    </script>
+  <!-- ============================================= -->
+  <!-- END CHATBOT WIDGET INTEGRATION -->
+</body>
+</html>

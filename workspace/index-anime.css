@@ -1,0 +1,411 @@
+/* Hero Section Animations Only */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(100, 200, 255, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 40px rgba(100, 200, 255, 0.8);
+    }
+}
+
+@keyframes backgroundShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Apply animations to existing elements */
+#home.parallax-hero {
+    animation: fadeInUp 1.2s ease-out;
+}
+
+#home.parallax-hero .hero-title {
+    animation: slideInDown 0.8s ease-out 0.2s both;
+}
+
+#home.parallax-hero .hero-subtitle {
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+#home.parallax-hero .tagline {
+    animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+#home.parallax-hero .cta-buttons {
+    animation: fadeInUp 0.8s ease-out 0.8s both;
+}
+
+#home.hero-parallax .btn-glow {
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+#home.hero-parallax .btn-glow:hover {
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+#home.hero-parallax .hero-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #4facfe 75%, #00f2fe 100%);
+    background-size: 400% 400%;
+    animation: backgroundShift 15s ease infinite;
+}
+
+
+/* ============================================
+   CONTACT SECTION - PREMIUM ANIMATIONS & INTERACTIONS
+   ============================================ */
+
+/* Fade-in + Slide-up animation on scroll */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Staggered reveal for contact items */
+@keyframes staggerFade {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Smooth underline sweep effect for hover */
+@keyframes underlineSweep {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Icon glow pulse effect */
+@keyframes iconGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.2);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+/* Button gradient animation */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ============================================
+   SCROLL TRIGGER ANIMATIONS
+   ============================================ */
+
+.section-header.scroll-animate {
+  animation: fadeSlideIn 0.8s ease-out forwards;
+}
+
+.contact-item.scroll-animate {
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: staggerFade 0.6s ease-out forwards;
+}
+
+/* Stagger delay for each contact item */
+.contact-item:nth-child(1).scroll-animate {
+  animation-delay: 0.1s;
+}
+
+.contact-item:nth-child(2).scroll-animate {
+  animation-delay: 0.2s;
+}
+
+.contact-item:nth-child(3).scroll-animate {
+  animation-delay: 0.3s;
+}
+
+.contact-form.scroll-animate {
+  animation: fadeSlideIn 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+/* ============================================
+   FORM INPUT ANIMATIONS
+   ============================================ */
+
+.contact-form input,
+.contact-form textarea {
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(10px);
+  padding: 12px 0 12px 16px;
+  font-size: 14px;
+}
+
+/* Floating label effect on focus */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background: rgba(255, 255, 255, 0.08);
+  border-bottom-color: rgba(255, 255, 255, 0.5);
+  outline: none;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+/* Input filled state - subtle scale */
+.contact-form input:valid:not(:placeholder-shown),
+.contact-form textarea:valid:not(:placeholder-shown) {
+  border-bottom-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Placeholder smooth transitions */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+  transition: color 0.3s ease;
+}
+
+.contact-form input:focus::placeholder,
+.contact-form textarea:focus::placeholder {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+/* ============================================
+   BUTTON MICRO-INTERACTIONS
+   ============================================ */
+
+.btn-glow {
+  position: relative;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  background-size: 200% 200%;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Button hover - glow expansion */
+.btn-glow:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3),
+              inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  letter-spacing: 1px;
+}
+
+/* Button active - press effect */
+.btn-glow:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3),
+              inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Success state animation */
+.btn-glow.success {
+  animation: buttonSuccess 0.6s ease-out;
+}
+
+@keyframes buttonSuccess {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ============================================
+   CONTACT ITEMS HOVER EFFECTS
+   ============================================ */
+
+.contact-item {
+  position: relative;
+  transition: all 0.3s ease;
+  padding-left: 12px;
+}
+
+.contact-item i {
+  transition: all 0.3s ease;
+  margin-right: 16px;
+  font-size: 20px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+/* Icon hover animation */
+.contact-item:hover i {
+  color: inherit;
+  animation: iconGlow 1.5s ease-out;
+}
+
+/* Text color shift on hover */
+.contact-item:hover {
+  color: rgba(255, 255, 255, 1);
+  transform: translateX(8px);
+}
+
+/* Underline effect for email/phone */
+.contact-item span {
+  position: relative;
+  display: inline-block;
+}
+
+.contact-item:hover span::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(99, 102, 241, 0.6), transparent);
+  animation: underlineSweep 0.4s ease-out forwards;
+}
+
+/* ============================================
+   CONTACT WRAPPER ANIMATIONS
+   ============================================ */
+
+.contact-wrapper {
+  animation: fadeSlideIn 0.8s ease-out 0.1s backwards;
+}
+
+.contact-wrapper:hover {
+  box-shadow: 0 8px 32px rgba(99, 102, 241, 0.15);
+}
+
+/* ============================================
+   SECTION HEADER PREMIUM STYLING
+   ============================================ */
+
+.section-header h2 {
+  position: relative;
+  display: inline-block;
+  animation: fadeSlideIn 0.8s ease-out forwards;
+}
+
+.section-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.5);
+  animation: underlineSweep 0.6s ease-out 0.3s forwards;
+  width: 0;
+}
+
+.section-subtitle {
+  animation: fadeSlideIn 0.8s ease-out 0.2s backwards;
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+/* ============================================
+   FORM FIELD STAGGER ANIMATION
+   ============================================ */
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  animation: fadeSlideIn 0.6s ease-out backwards;
+}
+
+.contact-form input:nth-of-type(1) {
+  animation-delay: 0.3s;
+}
+
+.contact-form input:nth-of-type(2) {
+  animation-delay: 0.4s;
+}
+
+.contact-form input:nth-of-type(3) {
+  animation-delay: 0.5s;
+}
+
+.contact-form input:nth-of-type(4) {
+  animation-delay: 0.6s;
+}
+
+.contact-form textarea {
+  animation-delay: 0.7s;
+}
+
+.contact-form button {
+  animation-delay: 0.8s;
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================ */
+
+@media (max-width: 768px) {
+  .contact-item:hover {
+    transform: translateX(4px);
+  }
+
+  .btn-glow:hover {
+    transform: translateY(-2px);
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px 0 10px 12px;
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+}
+
